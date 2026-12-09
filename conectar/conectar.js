@@ -15,7 +15,7 @@ const $ = (id) => document.getElementById(id);
 function loginOptions(settings) {
   const extras = settings.signupVersion === 'v5'
     ? { version: 'v5' }
-    : { setup: {}, featureType: 'whatsapp_business_app_onboarding', sessionInfoVersion: '3' };
+    : { version: 'v4', setup: {}, featureType: 'whatsapp_business_app_onboarding', sessionInfoVersion: '3' };
   return { config_id: settings.configId, response_type: 'code', override_default_response_type: true, extras };
 }
 
