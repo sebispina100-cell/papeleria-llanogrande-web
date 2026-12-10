@@ -1,0 +1,8 @@
+button { font: inherit; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.row { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+.row label { flex: 0 0 90px; font-weight: 600; }
+.row input { flex: 1; min-width: 0; font-family: Consolas, monospace; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.timer strong { font-size: 1.2rem; }
+.hint { color: var(--muted); font-size: .9rem; }
+pre { white-space: pre-wrap; word-break: break-all; font-size: .85rem; }
